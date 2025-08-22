@@ -1,0 +1,136 @@
+/* Cores inspiradas no Rock Brasileiro / Legião Urbana */
+:root {
+  --fundo: #121212;
+  --sidebar-bg: #1f1f1f;
+  --branco: #f5f5f5;
+  --amarelo: #d8c306;
+  --destaque: #d4af37;
+  --cinza-card: #2c2c2c;
+}
+
+/* Reset básico */
+body, h1, h2, h3, p {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: var(--fundo);
+  color: var(--branco);
+  display: flex;
+}
+
+/* Sidebar lateral */
+.sidebar {
+  position: fixed;
+  width: 200px;
+  height: 100vh;
+  background-color: var(--sidebar-bg);
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sidebar h2 {
+  margin-bottom: 2rem;
+  color: var(--destaque);
+  font-size: 1.5rem;
+}
+
+.sidebar nav a {
+  display: block;
+  margin: 1rem 0;
+  color: var(--branco);
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.sidebar nav a:hover {
+  color: var(--vermelho);
+  transform: translateX(5px);
+}
+
+/* Conteúdo principal */
+main {
+  margin-left: 200px;
+  flex: 1;
+}
+
+/* Header/banner */
+.hero {
+  position: relative;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.hero-img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  filter: brightness(50%);
+}
+
+.hero-title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 3rem;
+  color: var(--destaque);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Seções */
+section {
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+section h2 {
+  color: var(--vermelho);
+  margin-bottom: 1rem;
+  border-bottom: 2px solid var(--vermelho);
+  padding-bottom: 0.5rem;
+}
+
+/* Grid de bandas */
+.bandas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Cards */
+.card {
+  background-color: var(--cinza-card);
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 10px 20px rgba(0,0,0,0.7);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: var(--sidebar-bg);
+  margin-top: 2rem;
+  border-top: 2px solid var(--vermelho);
+}
